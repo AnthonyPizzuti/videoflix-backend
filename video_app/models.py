@@ -19,7 +19,7 @@ class Video(models.Model):
 
     created_at = models.DateTimeField(auto_now_add=True)
     title = models.CharField(max_length=100)
-    description = models.TextField()
+    description = models.TextField(max_length=200)
     category = models.CharField(max_length=50, choices=Category.choices)
     video_file = models.FileField(upload_to="videos/")
     thumbnail = models.ImageField(upload_to="thumbnail/", blank=True, null=True)
